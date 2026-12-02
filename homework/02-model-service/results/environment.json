@@ -1,0 +1,14 @@
+{
+  "python": "3.13.12",
+  "platform": "Linux-6.10.14-linuxkit-aarch64-with-glibc2.41",
+  "packages": {
+    "torch": "2.10.0+cpu",
+    "transformers": "4.57.6",
+    "fastapi": "0.142.2",
+    "grpcio": "1.84.0",
+    "pydantic": "2.14.1",
+    "protobuf": "7.36.2"
+  },
+  "image_id": "sha256:3cda86a60feb068940c90944ada450ed5fcf01d8118b74418538be1a0216850a",
+  "docker": "28.5.1"
+}

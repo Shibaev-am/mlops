@@ -1,0 +1,58 @@
+[
+  {
+    "protocol": "http",
+    "caption": "In this image we can see two cats on the couch.",
+    "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1",
+    "request_id": "d92490ab2a104d0b885d2b73ca2a5b1b",
+    "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"
+  },
+  {
+    "protocol": "grpc",
+    "caption": "In this image we can see two cats on the couch.",
+    "request_id": "5dda6f7bf5064f11aa5c1d6f316a10c1",
+    "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1",
+    "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"
+  },
+  {
+    "protocol": "http",
+    "caption": "In this image there are flowers and plants.",
+    "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1",
+    "request_id": "07b0358a6cb1409ebbe8003ecbe22bc4",
+    "image_sha256": "819c4825b32253c13b84d8105c0b7ea689b5efe837f354fa212844199c0c83bc"
+  },
+  {
+    "protocol": "grpc",
+    "caption": "In this image there are flowers and plants.",
+    "request_id": "77f51e5f12c3451a82edced861320466",
+    "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1",
+    "image_sha256": "819c4825b32253c13b84d8105c0b7ea689b5efe837f354fa212844199c0c83bc"
+  },
+  {
+    "protocol": "http",
+    "caption": "In this image we can see a hand with some objects on it.",
+    "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1",
+    "request_id": "297b7f1da56344cca23ce2a34b924e8d",
+    "image_sha256": "99cc4f5acf82f5f8a00654abae4aad3cb1d8df173954df612fdbf354869042aa"
+  },
+  {
+    "protocol": "grpc",
+    "caption": "In this image we can see a hand with some objects on it.",
+    "request_id": "16a2125be92342fca80d04fde7238bd1",
+    "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1",
+    "image_sha256": "99cc4f5acf82f5f8a00654abae4aad3cb1d8df173954df612fdbf354869042aa"
+  },
+  {
+    "protocol": "http",
+    "caption": "In",
+    "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1",
+    "request_id": "51a341471c05469d878dc0fa4a75ba7f",
+    "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"
+  },
+  {
+    "protocol": "grpc",
+    "caption": "In",
+    "request_id": "b9b3f9bd52ef4e44be0e50cf438061ca",
+    "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1",
+    "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"
+  }
+]

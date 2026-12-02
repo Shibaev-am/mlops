@@ -1,0 +1,15 @@
+Downloading/checking model.safetensors
+Error while downloading from https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/7e3e67edbbed1bf9888184d9df282b700a323964/model.safetensors: HTTPSConnectionPool(host='us.aws.cdn.hf.co', port=443): Read timed out.
+Trying to resume download...
+Downloading/checking added_tokens.json
+Downloading/checking tokenizer_config.json
+Downloading/checking special_tokens_map.json
+Downloading/checking chat_template.json
+Downloading/checking config.json
+Downloading/checking tokenizer.json
+Downloading/checking processor_config.json
+Downloading/checking generation_config.json
+Downloading/checking merges.txt
+Downloading/checking vocab.json
+Downloading/checking preprocessor_config.json
+Model download OK; all SHA-256 match

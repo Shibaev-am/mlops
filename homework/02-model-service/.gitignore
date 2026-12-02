@@ -1,2 +1,5 @@
 assets/model/
 assets/.download/
+starter/*_pb2.py
+starter/*_pb2_grpc.py
+starter/state/
