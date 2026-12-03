@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "catalog_sha256": "63e028efac164ea45c9b33d4a92f8b03e9deb1fe7ae981ead8a7b7fdbc7652ee",
+    "encoder": {
+      "model": "facebook/dinov2-small",
+      "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+      "dim": 384,
+      "preprocessing": {
+        "mode": "RGB",
+        "alpha_background": "white",
+        "square_padding": "white-centered",
+        "size": 224,
+        "resample": "bicubic",
+        "center_crop": false,
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "pooling": "last_hidden_state[:,0]",
+        "normalization": "L2"
+      }
+    },
+    "device": "cpu"
+  },
+  "next_row": 100000,
+  "elapsed_seconds": 1192.6810524766333,
+  "peak_rss_bytes": 5117665280,
+  "execution": {
+    "batch_size": 64,
+    "workers": 4,
+    "threads_per_worker": 8
+  },
+  "embeddings_sha256": "452f198b6d699eed5c57daa2db4ef94a5747feb1653918e8934d2217f0c1c14f"
+}

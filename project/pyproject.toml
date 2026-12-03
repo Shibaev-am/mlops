@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools==75.8.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plotfinder"
+version = "0.1.0"
+description = "Find an arXiv paper from a damaged screenshot of its plot"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "numpy==1.26.4",
+  "Pillow==11.1.0",
+  "faiss-cpu==1.10.0",
+  "torch==2.6.0",
+  "transformers==4.49.0",
+  "huggingface-hub==0.29.1",
+  "ImageHash==4.3.2",
+  "requests==2.32.3",
+  "tritonclient[http]==2.55.0",
+  "streamlit==1.42.2",
+  "psutil==6.1.1",
+]
+
+[project.scripts]
+plotfinder = "plotfinder.cli:main"
+
+[dependency-groups]
+dev = ["pytest==8.3.5", "ruff==0.9.10"]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = [".uv-cache", ".python", ".bootstrap", "data", "runs", "dist"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

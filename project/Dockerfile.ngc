@@ -1,0 +1,7 @@
+ARG TRITON_IMAGE=nvcr.io/nvidia/tritonserver:25.02-py3
+FROM ${TRITON_IMAGE}
+RUN python3 -m pip install --no-cache-dir --break-system-packages numpy==1.26.4 faiss-cpu==1.10.0
+COPY model_repository /models
+COPY src/plotfinder /models/plot_search/1/plotfinder
+ENV OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4
+CMD ["tritonserver", "--model-repository=/models", "--strict-model-config=true"]

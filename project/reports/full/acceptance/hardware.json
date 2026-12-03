@@ -1,0 +1,8 @@
+{
+  "cpu": "Intel(R) Xeon(R) Gold 6348 CPU @ 2.60GHz",
+  "logical_cpus": 96,
+  "physical_cores": 48,
+  "ram_bytes": 811624779776,
+  "python": "3.11.11",
+  "platform": "Linux-5.4.0-99-generic-x86_64-with-glibc2.31"
+}

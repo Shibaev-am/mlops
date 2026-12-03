@@ -1,0 +1,71 @@
+{
+  "catalog_sha256": "63e028efac164ea45c9b33d4a92f8b03e9deb1fe7ae981ead8a7b7fdbc7652ee",
+  "index": {
+    "count": 100000,
+    "dim": 384,
+    "unique_ids": 100000,
+    "metric": "cosine via normalized inner product",
+    "encoder": {
+      "model": "facebook/dinov2-small",
+      "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+      "dim": 384,
+      "preprocessing": {
+        "mode": "RGB",
+        "alpha_background": "white",
+        "square_padding": "white-centered",
+        "size": 224,
+        "resample": "bicubic",
+        "center_crop": false,
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "pooling": "last_hidden_state[:,0]",
+        "normalization": "L2"
+      }
+    },
+    "catalog_sha256": "63e028efac164ea45c9b33d4a92f8b03e9deb1fe7ae981ead8a7b7fdbc7652ee",
+    "index_sha256": "fcf5d1a42251cb188366f0615b7fa28f75d1eee083095c059f051d6e36b43e6f",
+    "embeddings_sha256": "452f198b6d699eed5c57daa2db4ef94a5747feb1653918e8934d2217f0c1c14f"
+  },
+  "query_suite_sha256": "551df52dddc2d499b4076b833be503d4fb169b9cd6d1c2289d52f411434da2de",
+  "split": "manual",
+  "device": "cpu",
+  "platform": "Linux-5.4.0-99-generic-x86_64-with-glibc2.31",
+  "local_server_exact_matches": 20,
+  "local_server_float32_ties": 0,
+  "metrics": {
+    "manual/screenshot": {
+      "queries": 20,
+      "dino_hit1": 0.7,
+      "dino_hit5": 0.9,
+      "phash_hit1": 0.0,
+      "phash_hit5": 0.05,
+      "encode_ms_p50": 37.543084006756544,
+      "encode_ms_p95": 55.49948532134295,
+      "network_search_ms_p50": 16.82301750406623,
+      "network_search_ms_p95": 18.166737677529454,
+      "phash_total_ms_p50": 13.465881580486894,
+      "phash_total_ms_p95": 17.322329105809334
+    },
+    "overall": {
+      "queries": 20,
+      "dino_hit1": 0.7,
+      "dino_hit5": 0.9,
+      "phash_hit1": 0.0,
+      "phash_hit5": 0.05,
+      "encode_ms_p50": 37.543084006756544,
+      "encode_ms_p95": 55.49948532134295,
+      "network_search_ms_p50": 16.82301750406623,
+      "network_search_ms_p95": 18.166737677529454,
+      "phash_total_ms_p50": 13.465881580486894,
+      "phash_total_ms_p95": 17.322329105809334
+    }
+  }
+}

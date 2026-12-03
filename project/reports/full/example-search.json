@@ -1,0 +1,67 @@
+{
+  "query": "data/manual/images/manual-58396.png",
+  "neighbor_ids": [
+    58396,
+    86123,
+    90698,
+    46522,
+    39382
+  ],
+  "neighbors": [
+    {
+      "id": 58396,
+      "figure_id": "1708.07147v1-Figure3-1.png",
+      "paper_id": "1708.07147v1",
+      "title": "Classification via Tensor Decompositions of Echo State Networks",
+      "caption": "Fig. 3: A typical input signal from the ‘Sine vs. Square Wave’ example.",
+      "arxiv_url": "https://arxiv.org/abs/1708.07147v1",
+      "image": "images/058396.png",
+      "pixel_sha256": "761e33943d73facfd85f72c8beba662c94abead9690bc0cbd40f4ffb0f475c7f",
+      "compound": false
+    },
+    {
+      "id": 86123,
+      "figure_id": "1902.11106v2-Figure20-1.png",
+      "paper_id": "1902.11106v2",
+      "title": "Operational Neural Networks",
+      "caption": "Figure 20: MSE plot during the 2-pass GIS operation for the 1st fold. The top-5 ranked operator sets found in three layers, (3rd, 2nd, 1st) are shown in parantheses. The native operator set of CNNs, (0, 0, 0), with operator set index 0, can get the 17th and 22nd ranks among the operator sets searched.",
+      "arxiv_url": "https://arxiv.org/abs/1902.11106v2",
+      "image": "images/086123.png",
+      "pixel_sha256": "813942fb5e9ab65205ecd3270504b608a4d5bacbc411075fbf0bedef893a1d1b",
+      "compound": false
+    },
+    {
+      "id": 90698,
+      "figure_id": "1905.05449v2-Figure6-1.png",
+      "paper_id": "1905.05449v2",
+      "title": "UAV Swarm-Enabled Aerial CoMP: A Physical Layer Security Perspective",
+      "caption": "Figure 6: Convergence of the proposed algorithm.",
+      "arxiv_url": "https://arxiv.org/abs/1905.05449v2",
+      "image": "images/090698.png",
+      "pixel_sha256": "066e7677656ba8a60d50fbe044ff9dad6f70b0a11b8d235bcdd9ccfc73bb3d42",
+      "compound": false
+    },
+    {
+      "id": 46522,
+      "figure_id": "1610.05075v1-Figure4-1.png",
+      "paper_id": "1610.05075v1",
+      "title": "Employing Game theory and Multilevel Analysis to Predict the Factors that affect Collaborative Learning Outcomes: An Empirical Study",
+      "caption": "Fig. 4. Contributions of students with different personality types",
+      "arxiv_url": "https://arxiv.org/abs/1610.05075v1",
+      "image": "images/046522.png",
+      "pixel_sha256": "6555a6de7e8bc944f08646894b7a8fc4300cdd42303e4589e1cf34fe42396bab",
+      "compound": false
+    },
+    {
+      "id": 39382,
+      "figure_id": "1603.03564v3-Figure4-1.png",
+      "paper_id": "1603.03564v3",
+      "title": "KLMAT: A Kernel Least Mean Absolute Third Algorithm",
+      "caption": "Fig. 4. Sunspot number time series.",
+      "arxiv_url": "https://arxiv.org/abs/1603.03564v3",
+      "image": "images/039382.png",
+      "pixel_sha256": "48272aba4b964dfb28b12d4466c9361de8a2e1bdb2e5a943a27208267c41319d",
+      "compound": false
+    }
+  ]
+}

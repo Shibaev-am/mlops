@@ -1,0 +1,114 @@
+triton-1  | Warning: '--strict-model-config' has been deprecated! Please use '--disable-auto-complete-config' instead.
+triton-1  | W1202 18:04:36.863879 1 pinned_memory_manager.cc:273] "Unable to allocate pinned system memory, pinned memory pool will not be available: CUDA driver version is insufficient for CUDA runtime version"
+triton-1  | I1202 18:04:36.863966 1 cuda_memory_manager.cc:117] "CUDA memory pool disabled"
+triton-1  | E1202 18:04:36.864230 1 server.cc:241] "CudaDriverHelper has not been initialized."
+triton-1  | I1202 18:04:36.866370 1 model_lifecycle.cc:472] "loading: plot_search:1"
+triton-1  | I1202 18:04:36.872351 1 python_be.cc:2249] "TRITONBACKEND_ModelInstanceInitialize: plot_search_0_0 (CPU device 0)"
+triton-1  | plot_search: loaded index once during initialize
+triton-1  | I1202 18:04:38.372464 1 model_lifecycle.cc:839] "successfully loaded 'plot_search'"
+triton-1  | I1202 18:04:38.372605 1 server.cc:604]
+triton-1  | +------------------+------+
+triton-1  | | Repository Agent | Path |
+triton-1  | +------------------+------+
+triton-1  | +------------------+------+
+triton-1  |
+triton-1  | I1202 18:04:38.372655 1 server.cc:631]
+triton-1  | +---------+---------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+triton-1  | | Backend | Path                                                                                              | Config                                                                                                                                                                                                     |
+triton-1  | +---------+---------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+triton-1  | | python  | /usr/local/lib/python3.11/site-packages/pytriton/tritonserver/backends/python/libtriton_python.so | {"cmdline":{"auto-complete-config":"false","backend-directory":"/usr/local/lib/python3.11/site-packages/pytriton/tritonserver/backends","min-compute-capability":"6.000000","default-max-batch-size":"4"}} |
+triton-1  | +---------+---------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+triton-1  |
+triton-1  | I1202 18:04:38.372743 1 server.cc:674]
+triton-1  | +-------------+---------+--------+
+triton-1  | | Model       | Version | Status |
+triton-1  | +-------------+---------+--------+
+triton-1  | | plot_search | 1       | READY  |
+triton-1  | +-------------+---------+--------+
+triton-1  |
+triton-1  | Error: Failed to initialize NVML
+triton-1  | W1202 18:04:38.374145 1 metrics.cc:798] "DCGM unable to start: DCGM initialization error"
+triton-1  | I1202 18:04:38.374437 1 metrics.cc:770] "Collecting CPU metrics"
+triton-1  | I1202 18:04:38.374565 1 tritonserver.cc:2598]
+triton-1  | +----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+triton-1  | | Option                           | Value                                                                                                                                                                                                           |
+triton-1  | +----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+triton-1  | | server_id                        | triton                                                                                                                                                                                                          |
+triton-1  | | server_version                   | 2.51.0                                                                                                                                                                                                          |
+triton-1  | | server_extensions                | classification sequence model_repository model_repository(unload_dependents) schedule_policy model_configuration system_shared_memory cuda_shared_memory binary_tensor_data parameters statistics trace logging |
+triton-1  | | model_repository_path[0]         | /models                                                                                                                                                                                                         |
+triton-1  | | model_control_mode               | MODE_NONE                                                                                                                                                                                                       |
+triton-1  | | strict_model_config              | 1                                                                                                                                                                                                               |
+triton-1  | | model_config_name                |                                                                                                                                                                                                                 |
+triton-1  | | rate_limit                       | OFF                                                                                                                                                                                                             |
+triton-1  | | pinned_memory_pool_byte_size     | 268435456                                                                                                                                                                                                       |
+triton-1  | | min_supported_compute_capability | 6.0                                                                                                                                                                                                             |
+triton-1  | | strict_readiness                 | 1                                                                                                                                                                                                               |
+triton-1  | | exit_timeout                     | 30                                                                                                                                                                                                              |
+triton-1  | | cache_enabled                    | 0                                                                                                                                                                                                               |
+triton-1  | +----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+triton-1  |
+triton-1  | I1202 18:04:38.455191 1 grpc_server.cc:2558] "Started GRPCInferenceService at 0.0.0.0:8001"
+triton-1  | I1202 18:04:38.455571 1 http_server.cc:4713] "Started HTTPService at 0.0.0.0:8000"
+triton-1  | I1202 18:04:38.497527 1 http_server.cc:362] "Started Metrics Service at 0.0.0.0:8002"
+triton-1  | Signal (15) received.
+triton-1  | I1202 18:04:52.673477 1 server.cc:305] "Waiting for in-flight requests to complete."
+triton-1  | I1202 18:04:52.673517 1 server.cc:321] "Timeout 30: Found 0 model versions that have in-flight inferences"
+triton-1  | I1202 18:04:52.673664 1 server.cc:336] "All models are stopped, unloading models"
+triton-1  | I1202 18:04:52.673676 1 server.cc:345] "Timeout 30: Found 1 live models and 0 in-flight non-inference requests"
+triton-1  | I1202 18:04:53.673778 1 server.cc:345] "Timeout 29: Found 1 live models and 0 in-flight non-inference requests"
+triton-1  | I1202 18:04:53.817067 1 model_lifecycle.cc:624] "successfully unloaded 'plot_search' version 1"
+triton-1  | I1202 18:04:54.673926 1 server.cc:345] "Timeout 28: Found 0 live models and 0 in-flight non-inference requests"
+triton-1  | Warning: '--strict-model-config' has been deprecated! Please use '--disable-auto-complete-config' instead.
+triton-1  | W1202 18:04:56.389198 1 pinned_memory_manager.cc:273] "Unable to allocate pinned system memory, pinned memory pool will not be available: CUDA driver version is insufficient for CUDA runtime version"
+triton-1  | I1202 18:04:56.389285 1 cuda_memory_manager.cc:117] "CUDA memory pool disabled"
+triton-1  | E1202 18:04:56.389481 1 server.cc:241] "CudaDriverHelper has not been initialized."
+triton-1  | I1202 18:04:56.391562 1 model_lifecycle.cc:472] "loading: plot_search:1"
+triton-1  | I1202 18:04:56.394374 1 python_be.cc:2249] "TRITONBACKEND_ModelInstanceInitialize: plot_search_0_0 (CPU device 0)"
+triton-1  | plot_search: loaded index once during initialize
+triton-1  | I1202 18:04:57.690641 1 model_lifecycle.cc:839] "successfully loaded 'plot_search'"
+triton-1  | I1202 18:04:57.690821 1 server.cc:604]
+triton-1  | +------------------+------+
+triton-1  | | Repository Agent | Path |
+triton-1  | +------------------+------+
+triton-1  | +------------------+------+
+triton-1  |
+triton-1  | I1202 18:04:57.690900 1 server.cc:631]
+triton-1  | +---------+---------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+triton-1  | | Backend | Path                                                                                              | Config                                                                                                                                                                                                     |
+triton-1  | +---------+---------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+triton-1  | | python  | /usr/local/lib/python3.11/site-packages/pytriton/tritonserver/backends/python/libtriton_python.so | {"cmdline":{"auto-complete-config":"false","backend-directory":"/usr/local/lib/python3.11/site-packages/pytriton/tritonserver/backends","min-compute-capability":"6.000000","default-max-batch-size":"4"}} |
+triton-1  | +---------+---------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+triton-1  |
+triton-1  | I1202 18:04:57.690979 1 server.cc:674]
+triton-1  | +-------------+---------+--------+
+triton-1  | | Model       | Version | Status |
+triton-1  | +-------------+---------+--------+
+triton-1  | | plot_search | 1       | READY  |
+triton-1  | +-------------+---------+--------+
+triton-1  |
+triton-1  | Error: Failed to initialize NVML
+triton-1  | W1202 18:04:57.692386 1 metrics.cc:798] "DCGM unable to start: DCGM initialization error"
+triton-1  | I1202 18:04:57.692817 1 metrics.cc:770] "Collecting CPU metrics"
+triton-1  | I1202 18:04:57.693002 1 tritonserver.cc:2598]
+triton-1  | +----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+triton-1  | | Option                           | Value                                                                                                                                                                                                           |
+triton-1  | +----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+triton-1  | | server_id                        | triton                                                                                                                                                                                                          |
+triton-1  | | server_version                   | 2.51.0                                                                                                                                                                                                          |
+triton-1  | | server_extensions                | classification sequence model_repository model_repository(unload_dependents) schedule_policy model_configuration system_shared_memory cuda_shared_memory binary_tensor_data parameters statistics trace logging |
+triton-1  | | model_repository_path[0]         | /models                                                                                                                                                                                                         |
+triton-1  | | model_control_mode               | MODE_NONE                                                                                                                                                                                                       |
+triton-1  | | strict_model_config              | 1                                                                                                                                                                                                               |
+triton-1  | | model_config_name                |                                                                                                                                                                                                                 |
+triton-1  | | rate_limit                       | OFF                                                                                                                                                                                                             |
+triton-1  | | pinned_memory_pool_byte_size     | 268435456                                                                                                                                                                                                       |
+triton-1  | | min_supported_compute_capability | 6.0                                                                                                                                                                                                             |
+triton-1  | | strict_readiness                 | 1                                                                                                                                                                                                               |
+triton-1  | | exit_timeout                     | 30                                                                                                                                                                                                              |
+triton-1  | | cache_enabled                    | 0                                                                                                                                                                                                               |
+triton-1  | +----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+triton-1  |
+triton-1  | I1202 18:04:57.701490 1 grpc_server.cc:2558] "Started GRPCInferenceService at 0.0.0.0:8001"
+triton-1  | I1202 18:04:57.701916 1 http_server.cc:4713] "Started HTTPService at 0.0.0.0:8000"
+triton-1  | I1202 18:04:57.744450 1 http_server.cc:362] "Started Metrics Service at 0.0.0.0:8002"

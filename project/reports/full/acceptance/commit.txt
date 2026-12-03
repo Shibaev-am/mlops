@@ -1,0 +1,1 @@
+Source copy without Git metadata; record the source snapshot separately.

@@ -1,0 +1,34 @@
+{
+  "count": 100000,
+  "dim": 384,
+  "unique_ids": 100000,
+  "metric": "cosine via normalized inner product",
+  "encoder": {
+    "model": "facebook/dinov2-small",
+    "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+    "dim": 384,
+    "preprocessing": {
+      "mode": "RGB",
+      "alpha_background": "white",
+      "square_padding": "white-centered",
+      "size": 224,
+      "resample": "bicubic",
+      "center_crop": false,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "pooling": "last_hidden_state[:,0]",
+      "normalization": "L2"
+    }
+  },
+  "catalog_sha256": "63e028efac164ea45c9b33d4a92f8b03e9deb1fe7ae981ead8a7b7fdbc7652ee",
+  "index_sha256": "fcf5d1a42251cb188366f0615b7fa28f75d1eee083095c059f051d6e36b43e6f",
+  "embeddings_sha256": "452f198b6d699eed5c57daa2db4ef94a5747feb1653918e8934d2217f0c1c14f"
+}

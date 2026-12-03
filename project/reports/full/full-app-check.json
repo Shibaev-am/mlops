@@ -1,0 +1,13 @@
+{
+  "query": "manual-58396",
+  "neighbor_ids": [
+    58396,
+    86123,
+    90698,
+    46522,
+    39382
+  ],
+  "links": 5,
+  "errors": [],
+  "method": "Streamlit AppTest; uploaded BytesIO and button injected; actual encoder and Triton HTTP used. Browser file chooser not verified."
+}

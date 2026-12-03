@@ -1,0 +1,230 @@
+{
+  "catalog_count": 100000,
+  "catalog_sha256": "63e028efac164ea45c9b33d4a92f8b03e9deb1fe7ae981ead8a7b7fdbc7652ee",
+  "index_sha256": "fcf5d1a42251cb188366f0615b7fa28f75d1eee083095c059f051d6e36b43e6f",
+  "checks": [
+    {
+      "id": 0,
+      "neighbors": [
+        0,
+        93667,
+        36701,
+        59423,
+        97055
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 1,
+      "neighbors": [
+        1,
+        68969,
+        30601,
+        12270,
+        4469
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 2,
+      "neighbors": [
+        2,
+        26554,
+        97216,
+        26555,
+        27397
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 3,
+      "neighbors": [
+        3,
+        3934,
+        94654,
+        90022,
+        10132
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 4,
+      "neighbors": [
+        4,
+        74312,
+        3608,
+        28821,
+        10399
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 5,
+      "neighbors": [
+        5,
+        67858,
+        41243,
+        40565,
+        90362
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 6,
+      "neighbors": [
+        6,
+        29524,
+        78328,
+        6387,
+        54591
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 7,
+      "neighbors": [
+        7,
+        12575,
+        72917,
+        39218,
+        39197
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 8,
+      "neighbors": [
+        8,
+        23354,
+        14988,
+        13666,
+        92258
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 9,
+      "neighbors": [
+        9,
+        44921,
+        23816,
+        78617,
+        87267
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 10,
+      "neighbors": [
+        10,
+        39112,
+        24838,
+        76344,
+        94523
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 11,
+      "neighbors": [
+        11,
+        12,
+        77642,
+        12870,
+        19524
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 12,
+      "neighbors": [
+        12,
+        11144,
+        12870,
+        19524,
+        56060
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 13,
+      "neighbors": [
+        13,
+        70184,
+        2440,
+        27940,
+        5783
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 14,
+      "neighbors": [
+        14,
+        15,
+        6322,
+        26473,
+        30669
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 15,
+      "neighbors": [
+        15,
+        14,
+        21863,
+        6187,
+        9800
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 16,
+      "neighbors": [
+        16,
+        84329,
+        93858,
+        84332,
+        25672
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 17,
+      "neighbors": [
+        17,
+        49241,
+        15924,
+        57440,
+        98759
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 18,
+      "neighbors": [
+        18,
+        50303,
+        93586,
+        78332,
+        38154
+      ],
+      "local_server_top5_exact": true
+    },
+    {
+      "id": 19,
+      "neighbors": [
+        19,
+        58352,
+        89316,
+        32018,
+        1823
+      ],
+      "local_server_top5_exact": true
+    }
+  ],
+  "ambiguous_skipped": [],
+  "invalid_dimension_rejected": true,
+  "healthy_after_error": true
+}

@@ -1,0 +1,15 @@
+services:
+  triton:
+    platform: linux/amd64
+    build:
+      context: .
+    ports:
+      - "127.0.0.1:${TRITON_HTTP_PORT:-8000}:8000"
+    volumes:
+      - ${ARTIFACT_DIR:-./data/pilot}:/artifacts:ro
+    shm_size: 1gb
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8000/v2/health/ready"]
+      interval: 5s
+      timeout: 3s
+      retries: 30

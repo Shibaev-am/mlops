@@ -1,0 +1,9 @@
+.venv/
+data/
+runs/
+.streamlit/secrets.toml
+.ruff_cache/
+*.log
+.bootstrap/
+.python/
+.uv-cache/

@@ -1,0 +1,6 @@
+services:
+  triton:
+    build:
+      dockerfile: Dockerfile.ngc
+      args:
+        TRITON_IMAGE: ${TRITON_IMAGE:-nvcr.io/nvidia/tritonserver:25.02-py3}

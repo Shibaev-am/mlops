@@ -1,0 +1,43 @@
+{
+  "description": "Secondary post-hoc metric: matching arXiv article, ignoring version; primary figure-ID metrics unchanged.",
+  "metrics": {
+    "automatic": {
+      "queries": 900,
+      "dino_paper_hit1": {
+        "hits": 678,
+        "rate": 0.7533333333333333
+      },
+      "dino_paper_hit5": {
+        "hits": 730,
+        "rate": 0.8111111111111111
+      },
+      "phash_paper_hit1": {
+        "hits": 621,
+        "rate": 0.69
+      },
+      "phash_paper_hit5": {
+        "hits": 642,
+        "rate": 0.7133333333333334
+      }
+    },
+    "manual": {
+      "queries": 20,
+      "dino_paper_hit1": {
+        "hits": 14,
+        "rate": 0.7
+      },
+      "dino_paper_hit5": {
+        "hits": 18,
+        "rate": 0.9
+      },
+      "phash_paper_hit1": {
+        "hits": 0,
+        "rate": 0.0
+      },
+      "phash_paper_hit5": {
+        "hits": 1,
+        "rate": 0.05
+      }
+    }
+  }
+}

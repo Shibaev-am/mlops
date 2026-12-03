@@ -1,0 +1,6 @@
+{
+  "catalog_sha256": "63e028efac164ea45c9b33d4a92f8b03e9deb1fe7ae981ead8a7b7fdbc7652ee",
+  "hashes_sha256": "5f8a9879db75b566783b5d61cd90cfb51c9ceecd955028405fa3159b69aefc18",
+  "method": "imagehash.phash(hash_size=8); shared square/224 preprocessing",
+  "elapsed_seconds": 842.2174769728445
+}

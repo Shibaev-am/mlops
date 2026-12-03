@@ -1,0 +1,36 @@
+{
+  "release": "plotfinder-2026-12-02",
+  "archive": {
+    "file": "plotfinder-data.tar.gz",
+    "sha256": "8dac83d23b1c624da8aa497b3b460e7add69386af91baae54fbcf420d56dac21",
+    "bytes": 3268893227,
+    "catalog_sha256": "63e028efac164ea45c9b33d4a92f8b03e9deb1fe7ae981ead8a7b7fdbc7652ee",
+    "files": 101142
+  },
+  "parts": [
+    {
+      "name": "plotfinder-data.tar.gz.part00",
+      "bytes": 1073741824,
+      "sha256": "894c1d93ab9e00a341542eb647f4138f96a7d255608bddfd5388345ab968ea7a",
+      "url": "https://github.com/Shibaev-am/mlops/releases/download/plotfinder-2026-12-02/plotfinder-data.tar.gz.part00"
+    },
+    {
+      "name": "plotfinder-data.tar.gz.part01",
+      "bytes": 1073741824,
+      "sha256": "925dfc2d7977fad9689e10a3b4628bc6c4aeb624072b3d035999a55e53eb0122",
+      "url": "https://github.com/Shibaev-am/mlops/releases/download/plotfinder-2026-12-02/plotfinder-data.tar.gz.part01"
+    },
+    {
+      "name": "plotfinder-data.tar.gz.part02",
+      "bytes": 1073741824,
+      "sha256": "c8e4cc2b657c37ea53826f681e0c41813ce08fdba5cfc766676c3fd301c85335",
+      "url": "https://github.com/Shibaev-am/mlops/releases/download/plotfinder-2026-12-02/plotfinder-data.tar.gz.part02"
+    },
+    {
+      "name": "plotfinder-data.tar.gz.part03",
+      "bytes": 47667755,
+      "sha256": "7a9e3ddfce22130f458d83e022d80ff8f9da41ed78b964cae2c7155ca1eb1514",
+      "url": "https://github.com/Shibaev-am/mlops/releases/download/plotfinder-2026-12-02/plotfinder-data.tar.gz.part03"
+    }
+  ]
+}

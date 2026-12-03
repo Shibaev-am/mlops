@@ -1,0 +1,9 @@
+*
+!Dockerfile
+!Dockerfile.ngc
+!src/
+!src/plotfinder/
+!src/plotfinder/**
+!model_repository/
+!model_repository/**
+**/__pycache__
